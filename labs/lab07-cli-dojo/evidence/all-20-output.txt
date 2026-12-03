@@ -1,0 +1,215 @@
+=== 1: Print the current folder ===
+C:\dojo
+=== 2: Create a b c in one command ===
+=== 3: Date into info.txt ===
+=== 4: Append computer name and print file ===
+Thu 12/03/2026 
+lab02-windows
+=== 5: Home folder and computer name ===
+C:\Users\Amir LAB02-WINDOWS
+=== 6: exe files starting with net ===
+ Volume in drive C is Windows
+ Volume Serial Number is 4E5F-C459
+
+ Directory of C:\Windows\System32
+
+09/13/2026  11:24 PM            81,920 net.exe
+09/13/2026  11:24 PM           184,320 net1.exe
+09/13/2026  11:24 PM            49,152 netbtugc.exe
+10/30/2026  01:24 PM           102,400 netcfg.exe
+09/13/2026  11:24 PM            98,304 NetCfgNotifyObjectHost.exe
+09/13/2026  11:24 PM            57,344 NetEvtFwdr.exe
+04/01/2024  12:22 PM            36,864 NetHost.exe
+10/30/2026  01:25 PM            57,344 netiougc.exe
+09/13/2026  11:24 PM            69,632 Netplwiz.exe
+09/13/2026  11:24 PM           122,880 netsh.exe
+10/30/2026  01:25 PM            69,632 NETSTAT.EXE
+              11 File(s)        929,792 bytes
+               0 Dir(s)  57,185,366,016 bytes free
+=== 7: Count dll files in System32 ===
+3441
+=== 8: IPv4 and default gateway ===
+   IPv4 Address. . . . . . . . . . . : 10.0.2.4
+   Default Gateway . . . . . . . . . : 10.0.2.1
+=== 9: MAC address ===
+
+Physical Address    Transport Name                                            
+=================== ==========================================================
+08-00-27-A9-7F-49   \Device\Tcpip_{A2C2F11D-3FEA-43B3-8CF1-1AB4BF0A4E74}      
+=== 10: Ping the gateway two times ===
+
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+=== 11: IP of ubuntu.com and DNS server ===
+Non-authoritative answer:
+
+Server:  UnKnown
+Address:  192.168.0.1
+
+Name:    ubuntu.com
+Addresses:  2620:2d:4000:1::28
+	  2620:2d:4000:1::26
+	  2620:2d:4000:1::27
+	  185.125.190.21
+	  185.125.190.29
+	  185.125.190.20
+
+=== 12: Route to 8.8.8.8 without names ===
+
+Tracing route to 8.8.8.8 over a maximum of 10 hops
+
+  1   107 ms   108 ms   120 ms  8.8.8.8 
+
+Trace complete.
+=== 13: PID listening on port 135 ===
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1188
+  TCP    [::]:135               [::]:0                 LISTENING       1188
+=== 14: PID to program name ===
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                   1188 Services                   0     17,628 K
+=== 15: Start and kill Notepad ===
+SUCCESS: Sent termination signal to the process "Notepad.exe" with PID 5060.
+=== 16: svchost with services ===
+
+Image Name                     PID Services                                    
+========================= ======== ============================================
+svchost.exe                   1072 BrokerInfrastructure, DcomLaunch, PlugPlay, 
+                                   Power, SystemEventsBroker                   
+svchost.exe                   1188 RpcEptMapper, RpcSs                         
+svchost.exe                   1256 LSM                                         
+svchost.exe                   1404 BDESVC                                      
+svchost.exe                   1496 NcbService                                  
+svchost.exe                   1536 lmhosts                                     
+svchost.exe                   1544 TimeBrokerSvc                               
+svchost.exe                   1668 ProfSvc                                     
+svchost.exe                   1676 Schedule                                    
+svchost.exe                   1736 nsi                                         
+svchost.exe                   1776 netprofm                                    
+svchost.exe                   1836 UserManager                                 
+svchost.exe                   1480 EventLog                                    
+svchost.exe                   2096 Themes                                      
+svchost.exe                   2104 SysMain                                     
+svchost.exe                   2112 EventSystem                                 
+svchost.exe                   2200 SENS                                        
+svchost.exe                   2276 AudioEndpointBuilder                        
+svchost.exe                   2284 FontCache                                   
+svchost.exe                   2412 Dnscache                                    
+svchost.exe                   2504 CoreMessagingRegistrar                      
+svchost.exe                   2556 Audiosrv                                    
+svchost.exe                   2632 TextInputManagementService                  
+svchost.exe                   2740 Dhcp                                        
+svchost.exe                   2788 DusmSvc                                     
+svchost.exe                   2900 StateRepository                             
+svchost.exe                   2952 WinHttpAutoProxySvc                         
+svchost.exe                   2992 Wcmsvc                                      
+svchost.exe                   3020 ShellHWDetection                            
+svchost.exe                   3168 BFE, mpssvc                                 
+svchost.exe                   3244 LanmanWorkstation                           
+svchost.exe                   3260 CryptSvc                                    
+svchost.exe                   3372 iphlpsvc                                    
+svchost.exe                   3380 DPS                                         
+svchost.exe                   3388 DiagTrack                                   
+svchost.exe                   3396 DispBrokerDesktopSvc                        
+svchost.exe                   3444 Winmgmt                                     
+svchost.exe                   3464 TrkWks                                      
+svchost.exe                   3508 WpnService                                  
+svchost.exe                   3872 LanmanServer                                
+svchost.exe                   4492 RmSvc                                       
+svchost.exe                   4784 webthreatdefsvc                             
+svchost.exe                   4812 Appinfo                                     
+svchost.exe                   5084 camsvc                                      
+svchost.exe                   5092 AppXSvc                                     
+svchost.exe                   4280 WSAIFabricSvc                               
+svchost.exe                   4844 WdiSystemHost                               
+svchost.exe                   4880 CDPUserSvc_4402b                            
+svchost.exe                   1044 webthreatdefusersvc_4402b                   
+svchost.exe                   2692 WpnUserService_4402b                        
+svchost.exe                   5200 TokenBroker                                 
+svchost.exe                   5524 CDPSvc                                      
+svchost.exe                   3424 cbdhsvc_4402b                               
+svchost.exe                   6484 UdkUserSvc_4402b                            
+svchost.exe                   5768 LicenseManager                              
+svchost.exe                   7184 UsoSvc                                      
+svchost.exe                   7888 wuauserv                                    
+svchost.exe                   7040 lfsvc                                       
+svchost.exe                   1704 BITS                                        
+svchost.exe                   4416 SSDPSRV                                     
+svchost.exe                    756 PcaSvc                                      
+svchost.exe                   7844 DoSvc                                       
+svchost.exe                   9376 StorSvc                                     
+svchost.exe                   9296 InventorySvc                                
+svchost.exe                   9064 whesvc                                      
+svchost.exe                   4800 wscsvc                                      
+svchost.exe                    904 NetSetupSvc                                 
+svchost.exe                   9128 InstallService                              
+svchost.exe                   7400 wuqisvc                                     
+svchost.exe                   2528 DisplayEnhancementService                   
+svchost.exe                  10052 ClipSVC                                     
+svchost.exe                   6608 defragsvc                                   
+svchost.exe                   3100 SensorService                               
+svchost.exe                   6232 W32Time                                     
+svchost.exe                   4588 DsSvc                                       
+=== 17: Files changed in last 7 days ===
+
+"C:\Windows\Logs\IsolationSession.log" 12/3/2026
+"C:\Windows\Logs\MeasuredBoot" 12/3/2026
+"C:\Windows\Logs\RecEnv_Ramdisk" 12/4/2026
+"C:\Windows\Logs\SIH" 12/3/2026
+"C:\Windows\Logs\StorGroupPolicy.log" 12/3/2026
+"C:\Windows\Logs\waasmedic" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate" 12/3/2026
+"C:\Windows\Logs\CBS\CBS.log" 12/3/2026
+"C:\Windows\Logs\DISM\dism.log" 12/3/2026
+ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\".
+"C:\Windows\Logs\MoSetup\UpdateAgent.log" 12/3/2026
+"C:\Windows\Logs\RecEnv_Ramdisk\diagerr.xml" 12/4/2026
+"C:\Windows\Logs\RecEnv_Ramdisk\diagwrn.xml" 12/4/2026
+"C:\Windows\Logs\RecEnv_Ramdisk\RRMP_Comm.DAT" 12/4/2026
+"C:\Windows\Logs\RecEnv_Ramdisk\setupact.log" 12/4/2026
+"C:\Windows\Logs\RecEnv_Ramdisk\setuperr.log" 12/4/2026
+"C:\Windows\Logs\SetupRecoveryDataTask\diagerr.xml" 12/3/2026
+"C:\Windows\Logs\SetupRecoveryDataTask\diagwrn.xml" 12/3/2026
+"C:\Windows\Logs\SetupRecoveryDataTask\setupact.log" 12/3/2026
+"C:\Windows\Logs\SIH\SIH.20261203.165411.640.1.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_115330_838.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_115635_153.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_115800_047.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_120225_105.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_120359_661.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_120832_122.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_121620_912.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_121824_874.etl" 12/3/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261203_122415_769.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.1.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.2.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.3.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.4.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.5.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.6.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.7.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.8.etl" 12/3/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261203.165411.662.9.etl" 12/3/2026
+"C:\Windows\Logs\WinREAgent\setupact.log" 12/3/2026
+=== 18: Last boot time ===
+System Boot Time:              12/3/2026, 4:53:04 PM
+=== 19: Mirror dojo skip txt with log ===
+
+ Log File : C:\dojo-run\robocopy.log
+=== 20: System file check without repair ===
+
+
+
+You must be an administrator running a console session in order to 
+
+
+use the sfc utility.
+
+
