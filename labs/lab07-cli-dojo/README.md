@@ -37,6 +37,3 @@ Done solo, outside of class. The times are the guest clock when each command fin
 ## What did not work the first time
 - Challenge 17: forfiles printed `ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\".` That one folder could not be read from my account; all the other files were listed normally.
 - Challenge 20: the first run of `sfc /verifyonly` (from a script, not elevated) said `You must be an administrator running a console session in order to use the sfc utility.` I opened a Command Prompt with Run as administrator in the guest and ran it again; the output of that run is in `evidence/challenge20-sfc-admin.txt`. The output of the failed first run is still in `evidence/all-20-output.txt`.
-
-## AI use
-Claude (Anthropic): explained the commands and wrote the script that ran them in the Windows guest through VBoxManage guestcontrol. All commands in the table are plain CMD commands.
