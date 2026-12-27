@@ -1,4 +1,4 @@
-**********************
+﻿**********************
 PowerShell transcript start
 Start time: 20261227214311
 Username: DESKTOP-QK01S3V\Kanat
@@ -44,10 +44,10 @@ Cmdlet          Stop-Transcript                                    7.0.0.0    Mi
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
 
-Имя
+NAME
     Stop-Service
     
-Краткий обзор
+SYNOPSIS
     Stops one or more running services.
     
     
@@ -56,7 +56,7 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
     ```powershell
     Stop-Service -Name "sysmonlog"
     ```
-    
+    
     This command stops the Performance Logs and Alerts (SysmonLog) service on the local computer.
     
      --------- Example 2: Stop a service by using the display name ---------
@@ -64,7 +64,7 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
     ```powershell
     Get-Service -DisplayName "telnet" | Stop-Service
     ```
-    
+    
     This command stops the Telnet service on the local computer. The command uses `Get-Service` to get
     an object that represents the Telnet service. The pipeline operator (`|`) pipes the object to
     `Stop-Service`, which stops the service.
@@ -75,16 +75,16 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
     Get-Service -Name "iisadmin" | Format-List -Property Name, DependentServices
     Stop-Service -Name "iisadmin" -Force -Confirm
     ```
-    
+    
     This example stops the IISAdmin service on the local computer. Because stopping this service also
     stops the services that depend on the IISAdmin service, it is best to precede `Stop-Service` with a
     command that lists the services that depend on the IISAdmin service.
-    
+    
     The first command lists the services that depend on IISAdmin. It uses `Get-Service` to get an object
     that represents the IISAdmin service. The pipeline operator (`|`) passes the result to the
     `Format-List` cmdlet. The command uses the **Property** parameter of `Format-List` to list only the
     **Name** and **DependentServices** properties of the service.
-    
+    
     The second command stops the IISAdmin service. The **Force** parameter is required to stop a service
     that has dependent services. The command uses the **Confirm** parameter to request confirmation from
     the user before it stops each service.
@@ -94,12 +94,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Parameter Force
 -Force [<System.Management.Automation.SwitchParameter>]
     Forces the cmdlet to stop a service even if that service has dependent services.
     
-    Обязательно?                    false
-    Позиция?                    Named
-    Значение по умолчанию                
-    Принимать входные данные конвейера?       false
-    Псевдонимы                      none
-    Принимать подстановочные знаки?  false
+    Required?                       false
+    Position?                       Named
+    Default value                        
+    Accept pipeline input?                    false
+    Aliases                         none
+    Accept wildcard characters?      false
 
 PS C:\Users\Kanat\osarch-kim> Get-Command *folder*
 
@@ -115,10 +115,10 @@ Alias           dir -> Get-ChildItem
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
 
-Имя
+NAME
     Get-ChildItem
     
-Краткий обзор
+SYNOPSIS
     Gets the items and child items in one or more specified locations.
     
     
@@ -127,17 +127,17 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     This example gets the child items from a file system directory. The filenames and subdirectory names
     are displayed. For empty locations (directories or folders), the command doesn't return any output
     and returns to the PowerShell prompt.
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify the directory `C:\Test`.
     `Get-ChildItem` displays the files and directories in the PowerShell console.
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Test
     ```
-    
+    
     ```Output
        Directory: C:\Test
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/15/2019     08:29                Logs
@@ -146,18 +146,18 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     -a----         2/1/2019     08:43            183 CreateTestFile.ps1
     -ar---        2/12/2019     14:31             27 ReadOnlyFile.txt
     ```
-    
+    
     By default `Get-ChildItem` lists the mode (**Attributes**), **LastWriteTime**, file size
     (**Length**), and the **Name** of the item. The letters in the **Mode** property can be interpreted
     as follows:
-    
+    
     - `l` (link)
     - `d` (directory)
     - `a` (archive)
     - `r` (read-only)
     - `h` (hidden)
     - `s` (system)
-    
+    
     For more information about the mode flags, see
     [about_FileSystem_Provider](../Microsoft.PowerShell.Core/About/about_FileSystem_Provider.md#attributes-flagsexpressi
     on).
@@ -165,15 +165,15 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
      --------- Example 2: Get child item names in a directory ---------
     
     This example lists only the names of items in a directory.
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify the directory `C:\Test`. The
     **Name** parameter returns only the file or directory names from the specified path. The names
     returned are relative to the value of the **Path** parameter.
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Test -Name
     ```
-    
+    
     ```Output
     Logs
     anotherfile.txt
@@ -186,37 +186,37 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     
     This example displays `.txt` files that are located in the current directory and its
     subdirectories.
-    
+    
     ```powershell
     Get-ChildItem -Path .\*.txt -Recurse -Force
     ```
-    
+    
     ```Output
         Directory: C:\Test\Logs\Adirectory
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     -a----        2/12/2019     16:16             20 Afile4.txt
     -a-h--        2/12/2019     15:52             22 hiddenfile.txt
     -a----        2/13/2019     13:26             20 LogFile4.txt
-    
+    
     Directory: C:\Test\Logs\Backup
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     -a----        2/12/2019     16:16             20 ATextFile.txt
     -a----        2/12/2019     15:50             20 LogFile3.txt
-    
+    
     Directory: C:\Test\Logs
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     -a----        2/12/2019     16:16             20 Afile.txt
     -a-h--        2/12/2019     15:52             22 hiddenfile.txt
     -a----        2/13/2019     13:26             20 LogFile1.txt
-    
+    
     Directory: C:\Test
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     -a----        2/13/2019     08:55             26 anotherfile.txt
@@ -224,7 +224,7 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     -a-h--        2/12/2019     15:52             22 hiddenfile.txt
     -ar---        2/12/2019     14:31             27 ReadOnlyFile.txt
     ```
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify `C:\Test\*.txt`. **Path** uses the
     asterisk (`*`) wildcard to specify all files with the filename extension `.txt`. The **Recurse**
     parameter searches the **Path** directory and its subdirectories, as shown in the **Directory:**
@@ -235,39 +235,39 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     
     In this example `Get-ChildItem` uses the **Include** parameter to find specific items from the
     directory specified by the **Path** parameter.
-    
+    
     ```powershell
     # When using the -Include parameter, if you don't include an asterisk in the path
     # the command returns no output.
     Get-ChildItem -Path C:\Test\ -Include *.txt
     ```
-    
+    
     ```Output
-    
+    
     ```
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Test\* -Include *.txt
     ```
-    
+    
     ```Output
         Directory: C:\Test
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     -a----        2/13/2019     08:55             26 anotherfile.txt
     -a----        2/12/2019     15:40         118014 Command.txt
     -ar---        2/12/2019     14:31             27 ReadOnlyFile.txt
     ```
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify the directory `C:\Test`. The
     **Path** parameter includes a trailing asterisk (`*`) wildcard to specify the directory's contents.
     The **Include** parameter uses an asterisk (`*`) wildcard to specify all files with the file name
     extension `.txt`.
-    
+    
     When the **Include** parameter is used, the **Path** parameter needs a trailing asterisk (`*`)
     wildcard to specify the directory's contents. For example, `-Path C:\Test\*`.
-    
+    
     - If the **Recurse** parameter is added to the command, the trailing asterisk (`*`) in the **Path**
       parameter is optional. The **Recurse** parameter gets items from the **Path** directory and its
       subdirectories. For example, `-Path C:\Test\ -Recurse -Include *.txt`
@@ -278,14 +278,14 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     
     The example's output shows the contents of the directory `C:\Test\Logs`. The output is a reference
     for the other commands that use the **Exclude** and **Recurse** parameters.
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Test\Logs
     ```
-    
+    
     ```Output
         Directory: C:\Test\Logs
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/15/2019     13:21                Adirectory
@@ -295,28 +295,28 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     -a----        2/13/2019     13:26             20 LogFile1.txt
     -a----        2/12/2019     16:24             23 systemlog1.log
     ```
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Test\Logs\* -Exclude A*
     ```
-    
+    
     ```Output
         Directory: C:\Test\Logs
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/15/2019     13:21                Backup
     -a----        2/13/2019     13:26             20 LogFile1.txt
     -a----        2/12/2019     16:24             23 systemlog1.log
     ```
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify the directory `C:\Test\Logs`. The
     **Exclude** parameter uses the asterisk (`*`) wildcard to specify any files or directories that
     begin with `A` or `a` are excluded from the output.
-    
+    
     When the **Exclude** parameter is used, a trailing asterisk (`*`) in the **Path** parameter is
     optional. For example, `-Path C:\Test\Logs` or `-Path C:\Test\Logs\*`.
-    
+    
     - If a trailing asterisk (`*`) isn't included in the **Path** parameter, the contents of the
       **Path** parameter are displayed. The exceptions are filenames or subdirectory names that match
       the **Exclude** parameter's value.
@@ -329,20 +329,20 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
      --------- Example 6: Get the registry keys from a registry hive ---------
     
     This example gets all the registry keys from `HKEY_LOCAL_MACHINE\HARDWARE`.
-    
+    
     `Get-ChildItem` uses the **Path** parameter to specify the registry key `HKLM:\HARDWARE`. The hive's
     path and top level of registry keys are displayed in the PowerShell console.
-    
+    
     For more information, see
     [about_Registry_Provider](../Microsoft.PowerShell.Core/About/about_Registry_Provider.md).
-    
+    
     ```powershell
     Get-ChildItem -Path HKLM:\HARDWARE
     ```
-    
+    
     ```Output
         Hive: HKEY_LOCAL_MACHINE\HARDWARE
-    
+    
     Name             Property
     ----             --------
     ACPI
@@ -351,20 +351,20 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     RESOURCEMAP
     UEFI
     ```
-    
+    
     ```powershell
     Get-ChildItem -Path HKLM:\HARDWARE -Exclude D*
     ```
-    
+    
     ```Output
        Hive: HKEY_LOCAL_MACHINE\HARDWARE
-    
+    
     Name                           Property
     ----                           --------
     ACPI
     RESOURCEMAP
     ```
-    
+    
     The first command shows the contents of the `HKLM:\HARDWARE` registry key. The **Exclude** parameter
     tells `Get-ChildItem` not to return any subkeys that start with `D*`. Currently, the **Exclude**
     parameter only works on subkeys, not item properties.
@@ -372,16 +372,16 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
      --------- Example 7: Get all certificates with code-signing authority ---------
     
     This example gets each certificate in the PowerShell `Cert:` drive that has code-signing authority.
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify the Certificate provider with the
     `Cert:` drive. The **Recurse** parameter searches the directory specified by **Path** and its
     subdirectories. The **CodeSigningCert** parameter gets only certificates that have code-signing
     authority.
-    
+    
     ```powershell
     Get-ChildItem -Path Cert:\* -Recurse -CodeSigningCert
     ```
-    
+    
     For more information about the Certificate provider and the `Cert:` drive, see
     [about_Certificate_Provider](../Microsoft.PowerShell.Security/About/about_Certificate_Provider.md).
     
@@ -390,34 +390,34 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     This example displays the items in a directory and its subdirectories. The **Depth** parameter
     determines the number of subdirectory levels to include in the recursion. Empty directories are
     excluded from the output.
-    
+    
     ```powershell
     Get-ChildItem -Path C:\Parent -Depth 2
     ```
-    
+    
     ```Output
         Directory: C:\Parent
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/14/2019     10:24                SubDir_Level1
     -a----        2/13/2019     08:55             26 file.txt
-    
+    
     Directory: C:\Parent\SubDir_Level1
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/14/2019     10:24                SubDir_Level2
     -a----        2/13/2019     08:55             26 file.txt
-    
+    
     Directory: C:\Parent\SubDir_Level1\SubDir_Level2
-    
+    
     Mode                LastWriteTime         Length Name
     ----                -------------         ------ ----
     d-----        2/14/2019     10:22                SubDir_Level3
     -a----        2/13/2019     08:55             26 file.txt
     ```
-    
+    
     The `Get-ChildItem` cmdlet uses the **Path** parameter to specify `C:\Parent`. The **Depth**
     parameter specifies two levels of recursion. `Get-ChildItem` displays the contents of the directory
     specified by the **Path** parameter and the two levels of subdirectories.
@@ -425,7 +425,7 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
      --------- Example 9: Getting hard link information ---------
     
     In PowerShell 6.2, an alternate view was added to get hard link information.
-    
+    
     ```powershell
     Get-ChildItem -Path C:\PathContainingHardLink | Format-Table -View childrenWithHardLink
     ```
@@ -433,14 +433,14 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
      --------- Example 10: Output for Non-Windows Operating Systems ---------
     
     In PowerShell 7.1 on Unix systems, the `Get-ChildItem` provides Unix-like output:
-    
+    
     ```powershell
     PS> Get-ChildItem /etc/r*
     ```
-    
+    
     ```Output
         Directory: /etc
-    
+    
     UnixMode   User Group    LastWriteTime Size Name
     --------   ---- -----    ------------- ---- ----
     drwxr-xr-x root wheel  9/30/2019 19:19  128 racoon
@@ -454,14 +454,14 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     -rw-r--r-- root wheel 10/23/2019 18:42  891 rtadvd.conf
     -rw-r--r-- root wheel  8/24/2017 21:54  891 rtadvd.conf~previous
     ```
-    
+    
     The new properties that are now part of the output are:
-    
+    
     - **UnixMode** is the file permissions as represented on a Unix system
     - **User** is the file owner
     - **Group** is the group owner
     - **Size** is the size of the file or directory as represented on a Unix system
-    
+    
     > [!NOTE]
     > This feature was moved from experimental to mainstream in PowerShell 7.1.
     
@@ -470,19 +470,19 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     The `dir` command in the Windows Command Shell shows the target location of a filesystem junction
     point. In PowerShell, this information is available from the **LinkTarget** property of the
     filesystem object returned by `Get-ChildItem` and is displayed in the default output.
-    
+    
     ```powershell
     PS D:\> New-Item -ItemType Junction -Name tmp -Target $Env:TEMP
     PS D:\> Get-ChildItem | Select-Object Name, LinkTarget
-    
+    
     Name     LinkTarget
     ----     ----------
     tmp      C:\Users\user1\AppData\Local\Temp
-    
+    
     PS D:\> Get-ChildItem
-    
+    
     Directory: D:\
-    
+    
     Mode          LastWriteTime    Length Name
     ----          -------------    ------ ----
     l----   12/16/2021  9:29 AM           tmp -> C:\Users\user1\AppData\Local\Temp
@@ -492,18 +492,18 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     
     This example attempts to get the target information for an AppX reparse point. Microsoft Store
     applications create AppX reparse points in the user's AppData directory.
-    
+    
     ```powershell
     Get-ChildItem ~\AppData\Local\Microsoft\WindowsApps\MicrosoftEdge.exe |
         Select-Object Mode, LinkTarget, LinkType, Name
     ```
-    
+    
     ```Output
     Mode  LinkTarget LinkType Name
     ----  ---------- -------- ----
     la---                     MicrosoftEdge.exe
     ```
-    
+    
     At this time, Windows doesn't provide a way to get the target information for an AppX reparse point.
     The **LinkTarget** and **LinkType** properties of the filesystem object are empty.
     
@@ -512,7 +512,7 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     ```powershell
     # Returns only .log files in C:\Test (filtering is performed by the FileSystem provider)
     Get-ChildItem -Path C:\Test -Filter '*.log'
-    
+    
     # Returns only .log files in C:\Test (filtering is performed by Get-ChildItem after the
     # FileSystem provider enumerates all files)
     Get-ChildItem -Path C:\Test -Include '*.log'
@@ -523,12 +523,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Recurse
 -Recurse [<System.Management.Automation.SwitchParameter>]
     Gets the items in the specified locations and in all child items of the locations.
     
-    Обязательно?                    false
-    Позиция?                    Named
-    Значение по умолчанию                
-    Принимать входные данные конвейера?       false
-    Псевдонимы                      none
-    Принимать подстановочные знаки?  false
+    Required?                       false
+    Position?                       Named
+    Default value                        
+    Accept pipeline input?                    false
+    Aliases                         none
+    Accept wildcard characters?      false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter *Hid*
 
@@ -541,12 +541,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter *Hid*
     **Hidden** property. By default, `Get-ChildItem` doesn't display hidden items. Use the **Force**
     parameter to get hidden items.
     
-    Обязательно?                    false
-    Позиция?                    Named
-    Значение по умолчанию                
-    Принимать входные данные конвейера?       false
-    Псевдонимы                      none
-    Принимать подстановочные знаки?  false
+    Required?                       false
+    Position?                       Named
+    Default value                        
+    Accept pipeline input?                    false
+    Aliases                         none
+    Accept wildcard characters?      false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Force
 
@@ -556,12 +556,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Force
     by provider. For more information, see
     [about_Providers](../Microsoft.PowerShell.Core/About/about_Providers.md).
     
-    Обязательно?                    false
-    Позиция?                    Named
-    Значение по умолчанию                
-    Принимать входные данные конвейера?       false
-    Псевдонимы                      none
-    Принимать подстановочные знаки?  false
+    Required?                       false
+    Position?                       Named
+    Default value                        
+    Accept pipeline input?                    false
+    Aliases                         none
+    Accept wildcard characters?      false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Attributes
 
@@ -617,12 +617,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Attributes
     - `R` (Read-only)
     - `S` (System)
     
-    Обязательно?                    false
-    Позиция?                    Named
-    Значение по умолчанию                
-    Принимать входные данные конвейера?       false
-    Псевдонимы                      none
-    Принимать подстановочные знаки?  false
+    Required?                       false
+    Position?                       Named
+    Default value                        
+    Accept pipeline input?                    false
+    Aliases                         none
+    Accept wildcard characters?      false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Parameter Newest
 No parameter matches criteria Newest.
@@ -641,11 +641,11 @@ SYNOPSIS
     This command gets all the event logs on the local computer. Logs are listed in the order that
     `Get-WinEvent` gets them. Classic logs are retrieved first, followed by the new Windows Event logs.
     It's possible for a log's **RecordCount** to be null, which is blank, or zero.
-    
+    
     ```powershell
     Get-WinEvent -ListLog *
     ```
-    
+    
     ```Output
     LogMode   MaximumSizeInBytes RecordCount LogName
     -------   ------------------ ----------- -------
@@ -655,7 +655,7 @@ SYNOPSIS
     Circular            20971520             ForwardedEvents
     Circular            20971520           0 HardwareEvents
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListLog** parameter uses the
     asterisk (`*`) wildcard to display information about each log.
     
@@ -664,11 +664,11 @@ SYNOPSIS
     This command gets an **EventLogConfiguration** object that represents the classic **Setup** log. The
     object includes information about the log, such as file size, provider, file path, and whether the
     log is enabled.
-    
+    
     ```powershell
     Get-WinEvent -ListLog Setup | Format-List -Property *
     ```
-    
+    
     ```Output
     FileSize                       : 69632
     IsLogFull                      : False
@@ -695,7 +695,7 @@ SYNOPSIS
     ProviderLatency                : 1000
     ProviderControlGuid            :
     ```
-    
+    
     The `Get-WinEvent` cmdlet uses the **ListLog** parameter to specify the **Setup** log. The object is
     sent down the pipeline to the `Format-List` cmdlet. `Format-List` uses the **Property** parameter
     with the asterisk (`*`) wildcard to display each property.
@@ -705,7 +705,7 @@ SYNOPSIS
     This command gets an **EventLogConfiguration** object that represents the classic **Security** log.
     The object is then used to configure settings for the log, such as max file size, file path, and
     whether the log is enabled.
-    
+    
     ```powershell
     $log = Get-WinEvent -ListLog Security
     $log.MaximumSizeInBytes = 1gb
@@ -719,7 +719,7 @@ SYNOPSIS
        Write-Error $ErrMsg
     }
     ```
-    
+    
     ```Output
     FileSize                       : 69632
     IsLogFull                      : False
@@ -746,7 +746,7 @@ SYNOPSIS
     ProviderLatency                : 1000
     ProviderControlGuid            :
     ```
-    
+    
     The `Get-WinEvent` cmdlet uses the **ListLog** parameter to specify the **Security** log. The object
     is saved to a variable. The **MaximumSizeInBytes** property is set to 1 gigabyte on the object. The
     **SaveChanges** method is called to push the change to the system inside of a try block to handle
@@ -759,11 +759,11 @@ SYNOPSIS
     This command only gets event logs on the local computer that contain events. It's possible for a
     log's **RecordCount** to be null or zero. The example uses the `$_` variable. For more information,
     see [about_Automatic_Variables](../Microsoft.PowerShell.Core/about/about_automatic_variables.md).
-    
+    
     ```powershell
     Get-WinEvent -ListLog * -ComputerName localhost | Where-Object { $_.RecordCount }
     ```
-    
+    
     ```Output
     LogMode   MaximumSizeInBytes RecordCount LogName
     -------   ------------------ ----------- -------
@@ -773,7 +773,7 @@ SYNOPSIS
     Circular             1052672           9 MSFTVPN Setup
     Circular             1052672         282 OAlerts
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListLog** parameter uses the
     asterisk (`*`) wildcard to display information about each log. The **ComputerName** parameter
     specifies to get the logs from the local computer, **localhost**. The objects are sent down the
@@ -787,7 +787,7 @@ SYNOPSIS
     Server01, Server02, and Server03. The `foreach` keyword is used because the **ComputerName**
     parameter accepts only one value. For more information, see
     [about_Foreach](../Microsoft.PowerShell.Core/about/about_Foreach.md).
-    
+    
     ```powershell
     $S = 'Server01', 'Server02', 'Server03'
     foreach ($Server in $S) {
@@ -797,7 +797,7 @@ SYNOPSIS
         Format-Table -AutoSize
     }
     ```
-    
+    
     ```Output
      LogMode MaximumSizeInBytes RecordCount LogName     ComputerName
      ------- ------------------ ----------- -------     ------------
@@ -805,12 +805,12 @@ SYNOPSIS
     Circular           15532032        9689 Application Server02
     Circular           15532032        5309 Application Server03
     ```
-    
+    
     The variable `$S` stores the names three servers: **Server01**, **Server02**, and **Server03**. The
     `foreach` statement uses a loop to process each server, `($Server in $S)`. The `foreach` statement
     block runs the `Get-WinEvent` command. The **ListLog** parameter specifies the **Application** log.
     The **ComputerName** parameter uses the variable `$Server` to get log information from each server.
-    
+    
     The objects are sent down the pipeline to the `Select-Object` cmdlet. `Select-Object` gets the
     properties **LogMode**, **MaximumSizeInBytes**, **RecordCount**, **LogName**, and uses a calculated
     expression to display the **ComputerName** using the `$Server` variable. The objects are sent down
@@ -820,23 +820,23 @@ SYNOPSIS
      --------- Example 6: Get event log providers and log names ---------
     
     This command gets the event log providers and the logs to which they write.
-    
+    
     ```powershell
     Get-WinEvent -ListProvider *
     ```
-    
+    
     ```Output
     Name     : .NET Runtime
     LogLinks : {Application}
     Opcodes  : {}
     Tasks    : {}
-    
+    
     Name     : .NET Runtime Optimization Service
     LogLinks : {Application}
     Opcodes  : {}
     Tasks    : {}
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListProvider** parameter
     uses the asterisk (`*`) wildcard to display information about each provider. In the output, the
     **Name** is the provider and **LogLinks** is the log that the provider writes to.
@@ -844,11 +844,11 @@ SYNOPSIS
      --------- Example 7: Get all event log providers that write to a specific log ---------
     
     This command gets all of the providers that write to the **Application** log.
-    
+    
     ```powershell
     (Get-WinEvent -ListLog Application).ProviderNames
     ```
-    
+    
     ```Output
     .NET Runtime
     .NET Runtime Optimization Service
@@ -857,7 +857,7 @@ SYNOPSIS
     Application Hang
     Application Management
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListLog** parameter uses
     **Application** to get objects for that log. **ProviderNames** is a property of the object and
     displays the providers that write to the **Application** log.
@@ -866,28 +866,28 @@ SYNOPSIS
     
     This command gets the event log providers with names that include a specific string in the
     provider's name.
-    
+    
     ```powershell
     Get-WinEvent -ListProvider *Policy*
     ```
-    
+    
     ```Output
     Name     : Group Policy Applications
     LogLinks : {Application}
     Opcodes  : {}
     Tasks    : {}
-    
+    
     Name     : Group Policy Client
     LogLinks : {Application}
     Opcodes  : {}
     Tasks    : {}
-    
+    
     Name     : Group Policy Data Sources
     LogLinks : {Application}
     Opcodes  : {}
     Tasks    : {}
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListProvider** parameter
     uses the asterisk (`*`) wildcard to find **Policy** anywhere within the provider's name.
     
@@ -895,11 +895,11 @@ SYNOPSIS
     
     This command lists the Event Ids that the **Microsoft-Windows-GroupPolicy** event provider generates
     along with the event description.
-    
+    
     ```powershell
     (Get-WinEvent -ListProvider Microsoft-Windows-GroupPolicy).Events | Format-Table Id, Description
     ```
-    
+    
     ```Output
       Id  Description
       --  -----------
@@ -909,7 +909,7 @@ SYNOPSIS
     4116  Started the Group Policy service initialization phase.
     4117  Group Policy Session started.
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **ListProvider** parameter
     specifies the provider, **Microsoft-Windows-GroupPolicy**. The expression is wrapped in parentheses
     and uses the **Events** property to get objects. The objects are sent down the pipeline to the
@@ -919,7 +919,7 @@ SYNOPSIS
     
     This example shows how to get information about a log's contents using event object properties.
     Event objects are stored in a variable and then grouped and counted by **Event Id** and **Level**.
-    
+    
     ```powershell
     $Event = Get-WinEvent -LogName 'Windows PowerShell'
     $Event.Count
@@ -927,10 +927,10 @@ SYNOPSIS
         Sort-Object -Property Count -Descending
     $Event | Group-Object -Property LevelDisplayName -NoElement
     ```
-    
+    
     ```Output
     195
-    
+    
     Count  Name
     -----  ----
       147  600
@@ -938,17 +938,17 @@ SYNOPSIS
        21  601
         3  403
         2  103
-    
+    
     Count  Name
     -----  ----
         2  Warning
       193  Information
     ```
-    
+    
     The `Get-WinEvent` cmdlet uses the **LogName** parameter to specify the **Windows PowerShell** event
     log. The event objects are stored in the `$Event` variable. The **Count** property of `$Event`shows
     the total number of logged events.
-    
+    
     The `$Event` variable is sent down the pipeline to the `Group-Object` cmdlet. `Group-Object` uses
     the **Property** parameter to specify the **Id** property and counts the objects by the event Id
     value. The **NoElement** parameter removes other properties from the objects output. The grouped
@@ -956,7 +956,7 @@ SYNOPSIS
     parameter to sort the objects by **Count**. The **Descending** parameter displays the output by
     count, from highest to lowest. In the output, the **Count** column contains the total number of each
     event. The **Name** column contains the grouped event Id numbers.
-    
+    
     The `$Event` variable is sent down the pipeline to the `Group-Object` cmdlet. `Group-Object` uses
     the **Property** parameter to specify the **LevelDisplayName** property and counts the objects by
     **LevelDisplayName**. The objects are grouped by the levels such as **Warning** and **Information**.
@@ -968,13 +968,13 @@ SYNOPSIS
     
     This example uses a comma-separated string of log names. The output is grouped by the level such as
     error or warning and the log name.
-    
+    
     ```powershell
     Get-WinEvent -LogName *PowerShell*, Microsoft-Windows-Kernel-WHEA* |
         Group-Object -Property LevelDisplayName, LogName -NoElement |
         Format-Table -AutoSize
     ```
-    
+    
     ```Output
     Count  Name
     -----  ----
@@ -987,7 +987,7 @@ SYNOPSIS
       444  Warning, Microsoft-Windows-PowerShell/Operational
       512  Warning, PowerShellCore/Operational
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **LogName** parameter uses a
     comma-separated string with the asterisk (`*`) wildcard to specify the log names. The objects are
     sent down the pipeline to the `Group-Object` cmdlet. `Group-Object` uses the **Property** parameter
@@ -1001,14 +1001,14 @@ SYNOPSIS
     
     `Get-WinEvent` can get event information from saved log files. This sample uses an archived
     PowerShell log that's stored on the local computer.
-    
+    
     ```powershell
     Get-WinEvent -Path 'C:\Test\Windows PowerShell.evtx'
     ```
-    
+    
     ```Output
        ProviderName: PowerShell
-    
+    
     TimeCreated              Id LevelDisplayName  Message
     -----------              -- ----------------  -------
     3/15/2019 13:54:13      403 Information       Engine state is changed from Available to Stopped...
@@ -1017,7 +1017,7 @@ SYNOPSIS
     3/15/2019 13:54:13      600 Information       Provider "Function" is Started...
     3/15/2019 13:54:13      600 Information       Provider "FileSystem" is Started...
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **Path** parameter specifies
     the directory and file name.
     
@@ -1026,14 +1026,14 @@ SYNOPSIS
     These commands get a specific number of events from an archived event log. `Get-WinEvent` has
     parameters that can get a maximum number of events or the oldest events. This sample uses an
     archived PowerShell log that's stored in **C:\Test\PowerShellCore Operational.evtx**.
-    
+    
     ```powershell
     Get-WinEvent -Path 'C:\Test\PowerShellCore Operational.evtx' -MaxEvents 100
     ```
-    
+    
     ```Output
        ProviderName: PowerShellCore
-    
+    
     TimeCreated                 Id   LevelDisplayName  Message
     -----------                 --   ----------------  -------
     3/15/2019 09:54:54        4104   Warning           Creating Scriptblock text (1 of 1):...
@@ -1044,7 +1044,7 @@ SYNOPSIS
     3/7/2019 10:53:22         8197   Verbose           Runspace state changed to Opening
     3/7/2019 10:53:22         8195   Verbose           Opening RunspacePool
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the computer. The **Path** parameter specifies
     the directory and filename. The **MaxEvents** parameter specifies that 100 records are displayed,
     from newest to oldest.
@@ -1055,13 +1055,13 @@ SYNOPSIS
     the order of oldest to newest. An archived ETW file is saved as an `.etl` such as **TraceLog.etl**.
     The events are listed in the order in which they're written to the log, so the *Oldest* parameter
     is required.
-    
+    
     ```powershell
     Get-WinEvent -Path 'C:\Tracing\TraceLog.etl' -Oldest |
       Sort-Object -Property TimeCreated -Descending |
         Select-Object -First 100
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the archived file. The **Path** parameter
     specifies the directory and file name. The **Oldest** parameter is used to output events in the
     order they're written, oldest to newest. The objects are sent down the pipeline to the
@@ -1076,12 +1076,12 @@ SYNOPSIS
     Because the files contain the same type of **.NET Framework** object, **EventLogRecord**, you can
     filter them with the same properties. The command requires the **Oldest** parameter because it's
     reading from an `.etl` file, but the **Oldest** parameter applies to each file.
-    
+    
     ```powershell
     Get-WinEvent -Path 'C:\Tracing\TraceLog.etl', 'C:\Test\Windows PowerShell.evtx' -Oldest |
       Where-Object { $_.Id -eq '403' }
     ```
-    
+    
     The `Get-WinEvent` cmdlet gets log information from the archived files. The **Path** parameter uses
     a comma-separated list to specify each files directory and file name. The **Oldest** parameter is
     used to output events in the order they're written, oldest to newest. The objects are sent down the
@@ -1096,16 +1096,16 @@ SYNOPSIS
     The filter methods are more efficient than using the `Where-Object` cmdlet. Filters are applied as
     the objects are retrieved. `Where-Object` retrieves all of the objects, then applies filters to all
     of the objects.
-    
+    
     ```powershell
     # Using the Where-Object cmdlet:
     $Yesterday = (Get-Date) - (New-TimeSpan -Day 1)
     Get-WinEvent -LogName 'Windows PowerShell' | Where-Object { $_.TimeCreated -ge $Yesterday }
-    
+    
     # Using the FilterHashtable parameter:
     $Yesterday = (Get-Date) - (New-TimeSpan -Day 1)
     Get-WinEvent -FilterHashtable @{ LogName='Windows PowerShell'; Level=3; StartTime=$Yesterday }
-    
+    
     # Using the FilterXML parameter:
     $xmlQuery = @'
     <QueryList>
@@ -1116,7 +1116,7 @@ SYNOPSIS
     </QueryList>
     '@
     Get-WinEvent -FilterXML $xmlQuery
-    
+    
     # Using the FilterXPath parameter:
     $XPath = '*[System[Level=3 and TimeCreated[timediff(@SystemTime) <= 86400000]]]'
     Get-WinEvent -LogName 'Windows PowerShell' -FilterXPath $XPath
@@ -1131,15 +1131,15 @@ SYNOPSIS
     FilterHashtable](/powershell/scripting/samples/Creating-Get-WinEvent-queries-with-FilterHashtable).
     For more information about hash tables, see
     [about_Hash_Tables](../Microsoft.PowerShell.Core/about/about_hash_tables.md).
-    
+    
     ```powershell
     $Date = (Get-Date).AddDays(-2)
     Get-WinEvent -FilterHashtable @{ LogName='Application'; StartTime=$Date; Id='1003' }
     ```
-    
+    
     The `Get-Date` cmdlet uses the **AddDays** method to get a date that's two days before the current
     date. The date object is stored in the `$Date` variable.
-    
+    
     The `Get-WinEvent` cmdlet gets log information. The **FilterHashtable** parameter is used to filter
     the output. The **LogName** key specifies the value as the **Application** log. The **StartTime**
     key uses the value stored in the `$Date` variable. The **Id** key uses an Event Id value, **1003**.
@@ -1148,7 +1148,7 @@ SYNOPSIS
     
     This example uses the **FilterHashtable** parameter to find Internet Explorer application errors
     that occurred within the last week.
-    
+    
     ```powershell
     $StartTime = (Get-Date).AddDays(-7)
     Get-WinEvent -FilterHashtable @{
@@ -1158,10 +1158,10 @@ SYNOPSIS
       StartTime=$StartTime
     }
     ```
-    
+    
     The `Get-Date` cmdlet uses the **AddDays** method to get a date that's seven days before the
     current date. The date object is stored in the `$StartTime` variable.
-    
+    
     The `Get-WinEvent` cmdlet gets log information. The **FilterHashtable** parameter is used to filter
     the output. The **LogName** key specifies the value as the **Application** log. The **ProviderName**
     key uses the value, **Application Error**, which is the event's **Source**. The **Data** key uses
@@ -1172,7 +1172,7 @@ SYNOPSIS
     Like Example 16 above, this example uses the **FilterHashtable** parameter to get events from the
     **Application** log. However, we add the **SuppressHashFilter** key to filter out **Information**
     level events.
-    
+    
     ```powershell
     $Date = (Get-Date).AddDays(-2)
     $filter = @{
@@ -1182,7 +1182,7 @@ SYNOPSIS
     }
     Get-WinEvent -FilterHashtable $filter
     ```
-    
+    
     In this example, `Get-WinEvent` gets all events from the **Application** log for the last two days
     except those that have a **Level** of 4 (Information).
 
@@ -1523,6 +1523,8 @@ StartType                 Property      System.ServiceProcess.ServiceStartMode S
 Status                    Property      System.ServiceProcess.ServiceControllerStatus Status {get;}
 ToString                  ScriptMethod  System.Object ToString();
 
+PS C:\Users\Kanat\osarch-kim> (Get-Service | Select-Object -First 1).GetType().FullName
+System.ServiceProcess.ServiceController
 PS C:\Users\Kanat\osarch-kim> Get-Help about_*Comparison*
 
 
@@ -3114,14 +3116,14 @@ SYNOPSIS
     --------- Example 1: Send echo requests to a remote computer ---------
     
     This example sends echo request packets from the local computer to the Server01 computer.
-    
+    
     ```powershell
     Test-Connection -TargetName Server01 -IPv4
     ```
-    
+    
     ```Output
        Destination: Server01
-    
+    
     Ping Source           Address                   Latency BufferSize Status
                                                        (ms)        (B)
     ---- ------           -------                   ------- ---------- ------
@@ -3130,17 +3132,17 @@ SYNOPSIS
        3 ADMIN1           *                               *          * TimedOut
        4 ADMIN1           10.59.137.44                   28         32 Success
     ```
-    
+    
     `Test-Connection` uses the **TargetName** parameter to specify the Server01 computer. The **IPv4**
     parameter specifies the protocol for the test.
-    
+    
     A series of **TestConnectionCommand+PingStatus** objects are sent to the output stream, one
     object per ping reply from the target machine.
     
      --------- Example 2: Send echo requests to several computers ---------
     
     This example sends pings from the local computer to several remote computers.
-    
+    
     ```powershell
     Test-Connection -TargetName Server01, Server02, Server12
     ```
@@ -3149,31 +3151,31 @@ SYNOPSIS
     
     This example uses the parameters of `Test-Connection` to customize the command. The local computer
     sends a ping test to a remote computer.
-    
+    
     ```powershell
     Test-Connection -TargetName Server01 -Count 3 -Delay 2 -MaxHops 255 -BufferSize 256
     ```
-    
+    
     `Test-Connection` uses the **TargetName** parameter to specify Server01. The **Count** parameter
     specifies three pings are sent to the Server01 computer with a **Delay** of 2-second intervals.
-    
+    
     You might use these options when the ping response is expected to take longer than usual, either
     because of an extended number of hops or a high-traffic network condition.
     
      --------- Example 4: Run a test as a background job ---------
     
     This example shows how to run a `Test-Connection` command as a PowerShell background job.
-    
+    
     ```powershell
     $job = Start-Job -ScriptBlock { Test-Connection -TargetName (Get-Content -Path "Servers.txt") }
     $Results = Receive-Job $job -Wait
     ```
-    
+    
     The `Start-Job` command uses the `Test-Connection` cmdlet to ping many computers in an enterprise.
     The value of the **TargetName** parameter is a `Get-Content` command that reads a list of computer
     names from the `Servers.txt` file. The command uses the `Start-Job` cmdlet to run the command as a
     background job and it saves the job in the `$job` variable.
-    
+    
     The `Receive-Job` command is instructed to `-Wait` until the job is completed, and then gets the
     results and stores them in the `$Results` variable.
     
@@ -3181,15 +3183,15 @@ SYNOPSIS
     
     This example creates a session on the Server01 computer only if at least one of the pings sent to
     the computer succeeds.
-    
+    
     ```powershell
     if (Test-Connection -TargetName Server01 -Quiet) { New-PSSession -ComputerName Server01 }
     ```
-    
+    
     The `Test-Connection` cmdlet pings the `Server01` computer, with the **Quiet** parameter provided.
     The resulting value is `$true` if any of the four pings succeed. If none of the pings succeed,
     the value is `$false`.
-    
+    
     If the `Test-Connection` command returns a value of `$true`, the command uses the `New-PSSession`
     cmdlet to create the **PSSession**.
     
@@ -3197,14 +3199,14 @@ SYNOPSIS
     
     Introduced in PowerShell 6.0, the **Traceroute** parameter maps a route between the local computer
     and the remote destination you specify with the **TargetName** parameter.
-    
+    
     ```powershell
     Test-Connection -TargetName www.google.com -Traceroute
     ```
-    
+    
     ```Output
        Target: google.com
-    
+    
     Hop Hostname                  Ping Latency Status           Source       TargetAddress
                                           (ms)
     --- --------                  ---- ------- ------           ------       -------------
@@ -3242,7 +3244,7 @@ SYNOPSIS
      11 172.217.9.174                2      21 Success          Lira         172.217.9.174
      11 172.217.9.174                3      22 Success          Lira         172.217.9.174
     ```
-    
+    
     The `Test-Connection` command is called with the **Traceroute** parameter. The results, which are
     `[Microsoft.PowerShell.Commands.TestConnectionCommand+TraceStatus]` objects, are output to
     the **Success** output stream.
@@ -3251,14 +3253,14 @@ SYNOPSIS
     
     When you use the **Detailed** parameter, this cmdlet returns a detailed information about the status
     of the TCP connection attempts.
-    
+    
     ```powershell
     Test-Connection bing.com -TCPPort 443 -Detailed -Count 4
     ```
-    
+    
     ```Output
        Target: bing.com
-    
+    
     Id Source     Address           Port Latency(ms) Connected Status
     -- ------     -------           ---- ----------- --------- ------
      1 circumflex 2620:1ec:c11::200  443          12 True      Success
@@ -5231,4 +5233,5 @@ PS C:\Users\Kanat\osarch-kim> Stop-Transcript
 PowerShell transcript end
 End time: 20261227214318
 **********************
+
 
