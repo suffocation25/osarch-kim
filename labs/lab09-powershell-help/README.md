@@ -1,4 +1,5 @@
 ﻿# Lab 9 — The Help-System Scavenger Hunt
+ Kim Amir 27.12.26
 
 Environment: **PowerShell 7.7.1** (`pwsh`) and **Windows CMD** (`cmd.exe`).
 
