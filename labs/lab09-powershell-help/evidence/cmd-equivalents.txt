@@ -1,4 +1,4 @@
-﻿===== GENERAL CMD BUILT-IN LIST: help =====
+﻿===== CMD BUILT-IN COMMAND INDEX: help =====
 For more information on a specific command, type HELP command-name
 ASSOC          Displays or modifies file extension associations.
 ATTRIB         Displays or changes file attributes.
@@ -96,7 +96,7 @@ WMIC           Displays WMI information inside interactive command shell.
 
 For more information on tools see the command-line reference in the online help.
 
-===== Q1: STOPPING A SERVICE (sc /?) =====
+===== Q1: sc /? =====
 
 ERROR:  Unrecognized command
 
@@ -190,12 +190,12 @@ sc queryex group= ""    - Enumerates active services not in a group
 sc query type= interact - Enumerates all interactive services
 sc query type= driver group= NDIS     - Enumerates all NDIS drivers
 
-===== Q1: STOPPING A SERVICE (sc stop /?) =====
+===== Q1: sc stop /? =====
 [SC] OpenService FAILED 123:
 
 The filename, directory name, or volume label syntax is incorrect.
 
-===== Q1: STOPPING A SERVICE (net help stop) =====
+===== Q1: net help stop =====
 The syntax of this command is:
 
 NET STOP
@@ -227,7 +227,7 @@ NET STOP can also stop services not provided with Windows.
 
 NET HELP command | MORE displays Help one screen at a time.
 
-===== Q2 & Q3: LISTING FOLDERS, SUBFOLDERS, AND HIDDEN FILES (dir /?) =====
+===== Q2 & Q3: dir /? =====
 Displays a list of files and subdirectories in a directory.
 
 DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]

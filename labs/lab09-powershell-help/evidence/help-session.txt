@@ -1,44 +1,44 @@
 ﻿**********************
-PowerShell transcript start
-Start time: 20261227212446
-Username: DESKTOP-QK01S3V\Kanat
-RunAs User: DESKTOP-QK01S3V\Kanat
-Configuration Name: 
-Machine: DESKTOP-QK01S3V (Microsoft Windows NT 10.0.26200.0)
-Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\pwsh.exe
-Process ID: 9400
+Начало записи сценария Windows PowerShell
+Время начала: 20261227212758
+Имя пользователя: DESKTOP-QK01S3V\Kanat
+Запуск от имени пользователя: DESKTOP-QK01S3V\Kanat
+Имя конфигурации: 
+Компьютер: DESKTOP-QK01S3V (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 9400
 PSVersion: 5.1.26100.8457
 PSEdition: Desktop
-OS: Microsoft Windows 10.0.26200
-Platform: 
 PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8457
+BuildVersion: 10.0.26100.8457
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
 PSRemotingProtocolVersion: 2.3
 SerializationVersion: 1.1.0.1
-WSManStackVersion: 3.0
 **********************
 
 PS C:\Users\Kanat\osarch-kim> Get-Command -Verb Stop
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Function        Stop-DscConfiguration                              1.1        PSDesiredStateConfiguration                                                  
-Function        Stop-Dtc                                           1.0.0.0    MsDtc                                                                        
-Function        Stop-DtcTransactionsTraceSession                   1.0.0.0    MsDtc                                                                        
-Function        Stop-EtwTraceSession                               1.0.0.0    EventTracingManagement                                                       
-Function        Stop-NetEventSession                               1.0.0.0    NetEventPacketCapture                                                        
-Function        Stop-PcsvDevice                                    1.0.0.0    PcsvDevice                                                                   
-Function        Stop-ScheduledTask                                 1.0.0.0    ScheduledTasks                                                               
-Function        Stop-StorageDiagnosticLog                          2.0.0.0    Storage                                                                      
-Function        Stop-StorageJob                                    2.0.0.0    Storage                                                                      
-Function        Stop-Trace                                         1.0.0.0    PSDiagnostics                                                                
-Cmdlet          Stop-AppvClientConnectionGroup                     1.0.0.0    AppvClient                                                                   
-Cmdlet          Stop-AppvClientPackage                             1.0.0.0    AppvClient                                                                   
-Cmdlet          Stop-Computer                                      3.1.0.0    Microsoft.PowerShell.Management                                              
-Cmdlet          Stop-DtcDiagnosticResourceManager                  1.0.0.0    MsDtc                                                                        
-Cmdlet          Stop-Job                                           3.0.0.0    Microsoft.PowerShell.Core                                                    
-Cmdlet          Stop-Process                                       3.1.0.0    Microsoft.PowerShell.Management                                              
-Cmdlet          Stop-ReFSDedupJob                                  2.0.0.0    Microsoft.ReFsDedup.Commands                                                 
-Cmdlet          Stop-Service                                       3.1.0.0    Microsoft.PowerShell.Management                                              
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Function        Stop-DscConfiguration                              1.1        PSDesiredStateConfiguration               
+Function        Stop-Dtc                                           1.0.0.0    MsDtc                                     
+Function        Stop-DtcTransactionsTraceSession                   1.0.0.0    MsDtc                                     
+Function        Stop-EtwTraceSession                               1.0.0.0    EventTracingManagement                    
+Function        Stop-NetEventSession                               1.0.0.0    NetEventPacketCapture                     
+Function        Stop-PcsvDevice                                    1.0.0.0    PcsvDevice                                
+Function        Stop-ScheduledTask                                 1.0.0.0    ScheduledTasks                            
+Function        Stop-StorageDiagnosticLog                          2.0.0.0    Storage                                   
+Function        Stop-StorageJob                                    2.0.0.0    Storage                                   
+Function        Stop-Trace                                         1.0.0.0    PSDiagnostics                             
+Cmdlet          Stop-AppvClientConnectionGroup                     1.0.0.0    AppvClient                                
+Cmdlet          Stop-AppvClientPackage                             1.0.0.0    AppvClient                                
+Cmdlet          Stop-Computer                                      3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Stop-DtcDiagnosticResourceManager                  1.0.0.0    MsDtc                                     
+Cmdlet          Stop-Job                                           3.0.0.0    Microsoft.PowerShell.Core                 
+Cmdlet          Stop-Process                                       3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Stop-ReFSDedupJob                                  2.0.0.0    Microsoft.ReFsDedup.Commands              
+Cmdlet          Stop-Service                                       3.1.0.0    Microsoft.PowerShell.Management           
 Cmdlet          Stop-Transcript                                    3.0.0.0    Microsoft.PowerShell.Host
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
@@ -51,9 +51,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Examples
     
 
 ЗАМЕЧАНИЯ
-    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только часть справки.
-        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой Update-Help.
-        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Stop-Service -Online" или 
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Stop-Service -Online" 
+    или 
            перейдите к https://go.microsoft.com/fwlink/?LinkID=113414.
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Parameter Force
@@ -69,14 +72,14 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Parameter Force
 
 PS C:\Users\Kanat\osarch-kim> Get-Command *folder*
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
 Application     WorkFolders.exe                                    10.0.26... C:\WINDOWS\system32\WorkFolders.exe
 
 PS C:\Users\Kanat\osarch-kim> Get-Alias dir
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
 Alias           dir -> Get-ChildItem
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
@@ -91,9 +94,12 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Examples
     
 
 ЗАМЕЧАНИЯ
-    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только часть справки.
-        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой Update-Help.
-        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Get-ChildItem -Online" или 
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Get-ChildItem -Online" 
+    или 
            перейдите к https://go.microsoft.com/fwlink/?LinkID=113308.
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Recurse
@@ -140,6 +146,9 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-ChildItem -Parameter Attributes
     Псевдонимы                      Отсутствует
     Динамический?                     true
 
+PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Parameter Newest
+Нет параметров, отвечающих критериям Newest.
+
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Examples
 
 ИМЯ
@@ -150,21 +159,13 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Examples
     
 
 ЗАМЕЧАНИЯ
-    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только часть справки.
-        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой Update-Help.
-        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Get-WinEvent -Online" или 
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Get-WinEvent -Online" 
+    или 
            перейдите к https://go.microsoft.com/fwlink/?LinkID=138336.
-
-PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Parameter LogName
-
--LogName <string[]>
-    
-    Требуется?                   false
-    Позиция?                     0
-    Принимать входные данные конвейера?true (ByValue, ByPropertyName)
-    Имя набора параметров           GetLogSet
-    Псевдонимы                      Отсутствует
-    Динамический?                     false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Parameter MaxEvents
 
@@ -180,55 +181,111 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-WinEvent -Parameter MaxEvents
 PS C:\Users\Kanat\osarch-kim> Get-WinEvent -LogName System -MaxEvents 20
 
 
-   ProviderName: Microsoft-Windows-IsolatedUserMode
-
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:23:19 PM             2 Сведения         Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS.                                    
-12/27/2026 9:22:49 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_SUCCESS.                               
-12/27/2026 9:22:49 PM             2 Сведения         Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS.                                    
-
-
-   ProviderName: Microsoft-Windows-Kernel-General
-
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:22:35 PM            16 Сведения         Журнал доступа в кусте \??\C:\ProgramData\Microsoft\Windows\AppRepository\Packages\Microsoft.PowerS...
-
-
    ProviderName: Service Control Manager
 
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:22:23 PM          7040 Сведения         Тип запуска службы "Фоновая интеллектуальная служба передачи (BITS)" был изменен с "Вручную" на "Ав...
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:27:15 PM          7040 Сведения         Тип запуска службы "Фоновая интеллектуальная служба передачи (BI...
+
+
+   ProviderName: Microsoft-Windows-WindowsUpdateClient
+
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:26:57 PM            44 Сведения         Центр обновления Windows начал скачивать обновление.               
 
 
    ProviderName: Microsoft-Windows-IsolatedUserMode
 
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:22:19 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_SUCCESS.                               
-12/27/2026 9:22:19 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_SUCCESS.                               
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:25:19 PM             2 Сведения         Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS. 
+12/27/2026 9:23:19 PM             2 Сведения         Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS. 
+12/27/2026 9:22:49 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_S...
+12/27/2026 9:22:49 PM             2 Сведения         Secure Trustlet Id 0 and Pid 0 stopped with status STATUS_SUCCESS. 
 
 
    ProviderName: Microsoft-Windows-Kernel-General
 
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:22:10 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages\Microsoft.Windows.ContentDeliveryM...
-12/27/2026 9:20:26 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages\Microsoft.Winget.Source_8wekyb3d8b...
-12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\ProgramData\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\S-1-5-21...
-12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d...
-12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d...
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:22:35 PM            16 Сведения         Журнал доступа в кусте \??\C:\ProgramData\Microsoft\Windows\AppR...
 
 
    ProviderName: Service Control Manager
 
-TimeCreated                      Id LevelDisplayName Message                                                                                               
------------                      -- ---------------- -------                                                                                               
-12/27/2026 9:20:06 PM          7040 Сведения         Тип запуска службы "Фоновая интеллектуальная служба передачи (BITS)" был изменен с "Автоматически" ...
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:22:23 PM          7040 Сведения         Тип запуска службы "Фоновая интеллектуальная служба передачи (BI...
 
--- More --
+
+   ProviderName: Microsoft-Windows-IsolatedUserMode
+
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:22:19 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_S...
+12/27/2026 9:22:19 PM             5 Сведения         Secure Trustlet NULL Id 0 and Pid 0 started with status STATUS_S...
+
+
+   ProviderName: Microsoft-Windows-Kernel-General
+
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:22:10 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages...
+12/27/2026 9:20:26 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages...
+12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\ProgramData\Packages\Microsoft.Win...
+12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages...
+12/27/2026 9:20:14 PM            16 Сведения         Журнал доступа в кусте \??\C:\Users\Kanat\AppData\Local\Packages...
+
+
+   ProviderName: Service Control Manager
+
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:20:06 PM          7040 Сведения         Тип запуска службы "Фоновая интеллектуальная служба передачи (BI...
+
+
+   ProviderName: Microsoft-Windows-WindowsUpdateClient
+
+TimeCreated                      Id LevelDisplayName Message                                                            
+-----------                      -- ---------------- -------                                                            
+12/27/2026 9:19:01 PM            44 Сведения         Центр обновления Windows начал скачивать обновление.               
+12/27/2026 9:19:01 PM            44 Сведения         Центр обновления Windows начал скачивать обновление.               
+12/27/2026 9:19:01 PM            44 Сведения         Центр обновления Windows начал скачивать обновление.               
+12/27/2026 9:19:01 PM            44 Сведения         Центр обновления Windows начал скачивать обновление.
+
+PS C:\Users\Kanat\osarch-kim> Get-Help Get-Process
+
+ИМЯ
+    Get-Process
+    
+СИНТАКСИС
+    Get-Process [[-Name] <string[]>]  [<CommonParameters>]
+    
+    Get-Process [[-Name] <string[]>]  [<CommonParameters>]
+    
+    Get-Process  [<CommonParameters>]
+    
+    Get-Process  [<CommonParameters>]
+    
+    Get-Process  [<CommonParameters>]
+    
+    Get-Process  [<CommonParameters>]
+    
+
+ПСЕВДОНИМЫ
+    gps
+    ps
+    
+
+ЗАМЕЧАНИЯ
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Get-Process -Online" 
+    или 
+           перейдите к https://go.microsoft.com/fwlink/?LinkID=113324.
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Get-Process -Parameter Name
 
@@ -243,17 +300,31 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Get-Process -Parameter Name
 
 PS C:\Users\Kanat\osarch-kim> Get-Alias gci
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
 Alias           gci -> Get-ChildItem
 
 PS C:\Users\Kanat\osarch-kim> Get-Alias -Definition Get-ChildItem
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Alias           dir -> Get-ChildItem                                                                                                                       
-Alias           gci -> Get-ChildItem                                                                                                                       
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Alias           dir -> Get-ChildItem                                                                                    
+Alias           gci -> Get-ChildItem                                                                                    
 Alias           ls -> Get-ChildItem
+
+PS C:\Users\Kanat\osarch-kim> Get-Command -Noun Item
+
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Cmdlet          Clear-Item                                         3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Copy-Item                                          3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Get-Item                                           3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Invoke-Item                                        3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Move-Item                                          3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          New-Item                                           3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Remove-Item                                        3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Rename-Item                                        3.1.0.0    Microsoft.PowerShell.Management           
+Cmdlet          Set-Item                                           3.1.0.0    Microsoft.PowerShell.Management
 
 PS C:\Users\Kanat\osarch-kim> Get-Command -Noun Item -CommandType Cmdlet
 Не удается разрешить набор параметров с использованием указанных именованных параметров.
@@ -261,13 +332,15 @@ PS C:\Users\Kanat\osarch-kim> Get-Command -Noun Item -CommandType Cmdlet
 PS C:\Users\Kanat\osarch-kim> (Get-Command -Noun Item -CommandType Cmdlet).Count
 Не удается разрешить набор параметров с использованием указанных именованных параметров.
 
+PS C:\Users\Kanat\osarch-kim> Get-Help about_*verb*
+
 PS C:\Users\Kanat\osarch-kim> Get-Command *Verb*
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Function        Disable-DeliveryOptimizationVerboseLogs            1.0.3.0    DeliveryOptimization                                                         
-Function        Enable-DeliveryOptimizationVerboseLogs             1.0.3.0    DeliveryOptimization                                                         
-Function        Get-Verb                                                                                                                                   
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Function        Disable-DeliveryOptimizationVerboseLogs            1.0.3.0    DeliveryOptimization                      
+Function        Enable-DeliveryOptimizationVerboseLogs             1.0.3.0    DeliveryOptimization                      
+Function        Get-Verb                                                                                                
 Cmdlet          Write-Verbose                                      3.1.0.0    Microsoft.PowerShell.Utility
 
 PS C:\Users\Kanat\osarch-kim> Get-Verb | Where-Object Verb -in 'Create','New'
@@ -276,65 +349,105 @@ Verb Group
 ---- ----- 
 New  Common
 
-PS C:\Users\Kanat\osarch-kim> Get-Help Get-Verb -Examples
-
-ИМЯ
-    Get-Verb
-    
-ОПИСАНИЕ
-
-PS C:\Users\Kanat\osarch-kim> Get-Process | Get-Member -MemberType Property,AliasProperty
+PS C:\Users\Kanat\osarch-kim> Get-Process | Get-Member
 
 
    TypeName: System.Diagnostics.Process
 
-Name                       MemberType    Definition                                                             
-----                       ----------    ----------                                                             
-Handles                    AliasProperty Handles = Handlecount                                                  
-Name                       AliasProperty Name = ProcessName                                                     
-NPM                        AliasProperty NPM = NonpagedSystemMemorySize64                                       
-PM                         AliasProperty PM = PagedMemorySize64                                                 
-SI                         AliasProperty SI = SessionId                                                         
-VM                         AliasProperty VM = VirtualMemorySize64                                               
-WS                         AliasProperty WS = WorkingSet64                                                      
-BasePriority               Property      int BasePriority {get;}                                                
-Container                  Property      System.ComponentModel.IContainer Container {get;}                      
-EnableRaisingEvents        Property      bool EnableRaisingEvents {get;set;}                                    
-ExitCode                   Property      int ExitCode {get;}                                                    
-ExitTime                   Property      datetime ExitTime {get;}                                               
-Handle                     Property      System.IntPtr Handle {get;}                                            
-HandleCount                Property      int HandleCount {get;}                                                 
-HasExited                  Property      bool HasExited {get;}                                                  
-Id                         Property      int Id {get;}                                                          
-MachineName                Property      string MachineName {get;}                                              
-MainModule                 Property      System.Diagnostics.ProcessModule MainModule {get;}                     
-MainWindowHandle           Property      System.IntPtr MainWindowHandle {get;}                                  
-MainWindowTitle            Property      string MainWindowTitle {get;}                                          
-MaxWorkingSet              Property      System.IntPtr MaxWorkingSet {get;set;}                                 
-MinWorkingSet              Property      System.IntPtr MinWorkingSet {get;set;}                                 
-Modules                    Property      System.Diagnostics.ProcessModuleCollection Modules {get;}              
-NonpagedSystemMemorySize   Property      int NonpagedSystemMemorySize {get;}                                    
-NonpagedSystemMemorySize64 Property      long NonpagedSystemMemorySize64 {get;}                                 
-PagedMemorySize            Property      int PagedMemorySize {get;}                                             
-PagedMemorySize64          Property      long PagedMemorySize64 {get;}                                          
-PagedSystemMemorySize      Property      int PagedSystemMemorySize {get;}                                       
-PagedSystemMemorySize64    Property      long PagedSystemMemorySize64 {get;}                                    
-PeakPagedMemorySize        Property      int PeakPagedMemorySize {get;}                                         
-PeakPagedMemorySize64      Property      long PeakPagedMemorySize64 {get;}                                      
-PeakVirtualMemorySize      Property      int PeakVirtualMemorySize {get;}                                       
-PeakVirtualMemorySize64    Property      long PeakVirtualMemorySize64 {get;}                                    
-PeakWorkingSet             Property      int PeakWorkingSet {get;}                                              
-PeakWorkingSet64           Property      long PeakWorkingSet64 {get;}                                           
-PriorityBoostEnabled       Property      bool PriorityBoostEnabled {get;set;}                                   
-PriorityClass              Property      System.Diagnostics.ProcessPriorityClass PriorityClass {get;set;}       
-PrivateMemorySize          Property      int PrivateMemorySize {get;}                                           
-PrivateMemorySize64        Property      long PrivateMemorySize64 {get;}                                        
-PrivilegedProcessorTime    Property      timespan PrivilegedProcessorTime {get;}                                
-ProcessName                Property      string ProcessName {get;}                                              
-ProcessorAffinity          Property      System.IntPtr ProcessorAffinity {get;set;}                             
-Responding                 Property      bool Responding {get;}                                                 
-SafeHandle                 Property      Microsoft.Win32.SafeHandles.SafeProcessHandle SafeHandle {get;}        
--- More --
+Name                       MemberType     Definition                                                                    
+----                       ----------     ----------                                                                    
+Handles                    AliasProperty  Handles = Handlecount                                                         
+Name                       AliasProperty  Name = ProcessName                                                            
+NPM                        AliasProperty  NPM = NonpagedSystemMemorySize64                                              
+PM                         AliasProperty  PM = PagedMemorySize64                                                        
+SI                         AliasProperty  SI = SessionId                                                                
+VM                         AliasProperty  VM = VirtualMemorySize64                                                      
+WS                         AliasProperty  WS = WorkingSet64                                                             
+Disposed                   Event          System.EventHandler Disposed(System.Object, System.EventArgs)                 
+ErrorDataReceived          Event          System.Diagnostics.DataReceivedEventHandler ErrorDataReceived(System.Object...
+Exited                     Event          System.EventHandler Exited(System.Object, System.EventArgs)                   
+OutputDataReceived         Event          System.Diagnostics.DataReceivedEventHandler OutputDataReceived(System.Objec...
+BeginErrorReadLine         Method         void BeginErrorReadLine()                                                     
+BeginOutputReadLine        Method         void BeginOutputReadLine()                                                    
+CancelErrorRead            Method         void CancelErrorRead()                                                        
+CancelOutputRead           Method         void CancelOutputRead()                                                       
+Close                      Method         void Close()                                                                  
+CloseMainWindow            Method         bool CloseMainWindow()                                                        
+CreateObjRef               Method         System.Runtime.Remoting.ObjRef CreateObjRef(type requestedType)               
+Dispose                    Method         void Dispose(), void IDisposable.Dispose()                                    
+Equals                     Method         bool Equals(System.Object obj)                                                
+GetHashCode                Method         int GetHashCode()                                                             
+GetLifetimeService         Method         System.Object GetLifetimeService()                                            
+GetType                    Method         type GetType()                                                                
+InitializeLifetimeService  Method         System.Object InitializeLifetimeService()                                     
+Kill                       Method         void Kill()                                                                   
+Refresh                    Method         void Refresh()                                                                
+Start                      Method         bool Start()                                                                  
+ToString                   Method         string ToString()                                                             
+WaitForExit                Method         bool WaitForExit(int milliseconds), void WaitForExit()                        
+WaitForInputIdle           Method         bool WaitForInputIdle(int milliseconds), bool WaitForInputIdle()              
+__NounName                 NoteProperty   string __NounName=Process                                                     
+BasePriority               Property       int BasePriority {get;}                                                       
+Container                  Property       System.ComponentModel.IContainer Container {get;}                             
+EnableRaisingEvents        Property       bool EnableRaisingEvents {get;set;}                                           
+ExitCode                   Property       int ExitCode {get;}                                                           
+ExitTime                   Property       datetime ExitTime {get;}                                                      
+Handle                     Property       System.IntPtr Handle {get;}                                                   
+HandleCount                Property       int HandleCount {get;}                                                        
+HasExited                  Property       bool HasExited {get;}                                                         
+Id                         Property       int Id {get;}                                                                 
+MachineName                Property       string MachineName {get;}                                                     
+MainModule                 Property       System.Diagnostics.ProcessModule MainModule {get;}                            
+MainWindowHandle           Property       System.IntPtr MainWindowHandle {get;}                                         
+MainWindowTitle            Property       string MainWindowTitle {get;}                                                 
+MaxWorkingSet              Property       System.IntPtr MaxWorkingSet {get;set;}                                        
+MinWorkingSet              Property       System.IntPtr MinWorkingSet {get;set;}                                        
+Modules                    Property       System.Diagnostics.ProcessModuleCollection Modules {get;}                     
+NonpagedSystemMemorySize   Property       int NonpagedSystemMemorySize {get;}                                           
+NonpagedSystemMemorySize64 Property       long NonpagedSystemMemorySize64 {get;}                                        
+PagedMemorySize            Property       int PagedMemorySize {get;}                                                    
+PagedMemorySize64          Property       long PagedMemorySize64 {get;}                                                 
+PagedSystemMemorySize      Property       int PagedSystemMemorySize {get;}                                              
+PagedSystemMemorySize64    Property       long PagedSystemMemorySize64 {get;}                                           
+PeakPagedMemorySize        Property       int PeakPagedMemorySize {get;}                                                
+PeakPagedMemorySize64      Property       long PeakPagedMemorySize64 {get;}                                             
+PeakVirtualMemorySize      Property       int PeakVirtualMemorySize {get;}                                              
+PeakVirtualMemorySize64    Property       long PeakVirtualMemorySize64 {get;}                                           
+PeakWorkingSet             Property       int PeakWorkingSet {get;}                                                     
+PeakWorkingSet64           Property       long PeakWorkingSet64 {get;}                                                  
+PriorityBoostEnabled       Property       bool PriorityBoostEnabled {get;set;}                                          
+PriorityClass              Property       System.Diagnostics.ProcessPriorityClass PriorityClass {get;set;}              
+PrivateMemorySize          Property       int PrivateMemorySize {get;}                                                  
+PrivateMemorySize64        Property       long PrivateMemorySize64 {get;}                                               
+PrivilegedProcessorTime    Property       timespan PrivilegedProcessorTime {get;}                                       
+ProcessName                Property       string ProcessName {get;}                                                     
+ProcessorAffinity          Property       System.IntPtr ProcessorAffinity {get;set;}                                    
+Responding                 Property       bool Responding {get;}                                                        
+SafeHandle                 Property       Microsoft.Win32.SafeHandles.SafeProcessHandle SafeHandle {get;}               
+SessionId                  Property       int SessionId {get;}                                                          
+Site                       Property       System.ComponentModel.ISite Site {get;set;}                                   
+StandardError              Property       System.IO.StreamReader StandardError {get;}                                   
+StandardInput              Property       System.IO.StreamWriter StandardInput {get;}                                   
+StandardOutput             Property       System.IO.StreamReader StandardOutput {get;}                                  
+StartInfo                  Property       System.Diagnostics.ProcessStartInfo StartInfo {get;set;}                      
+StartTime                  Property       datetime StartTime {get;}                                                     
+SynchronizingObject        Property       System.ComponentModel.ISynchronizeInvoke SynchronizingObject {get;set;}       
+Threads                    Property       System.Diagnostics.ProcessThreadCollection Threads {get;}                     
+TotalProcessorTime         Property       timespan TotalProcessorTime {get;}                                            
+UserProcessorTime          Property       timespan UserProcessorTime {get;}                                             
+VirtualMemorySize          Property       int VirtualMemorySize {get;}                                                  
+VirtualMemorySize64        Property       long VirtualMemorySize64 {get;}                                               
+WorkingSet                 Property       int WorkingSet {get;}                                                         
+WorkingSet64               Property       long WorkingSet64 {get;}                                                      
+PSConfiguration            PropertySet    PSConfiguration {Name, Id, PriorityClass, FileVersion}                        
+PSResources                PropertySet    PSResources {Name, Id, Handlecount, WorkingSet, NonPagedMemorySize, PagedMe...
+Company                    ScriptProperty System.Object Company {get=$this.Mainmodule.FileVersionInfo.CompanyName;}     
+CPU                        ScriptProperty System.Object CPU {get=$this.TotalProcessorTime.TotalSeconds;}                
+Description                ScriptProperty System.Object Description {get=$this.Mainmodule.FileVersionInfo.FileDescrip...
+FileVersion                ScriptProperty System.Object FileVersion {get=$this.Mainmodule.FileVersionInfo.FileVersion;} 
+Path                       ScriptProperty System.Object Path {get=$this.Mainmodule.FileName;}                           
+Product                    ScriptProperty System.Object Product {get=$this.Mainmodule.FileVersionInfo.ProductName;}     
+ProductVersion             ScriptProperty System.Object ProductVersion {get=$this.Mainmodule.FileVersionInfo.ProductV...
 
 PS C:\Users\Kanat\osarch-kim> Get-Process | Get-Member *Memory*
 
@@ -363,85 +476,95 @@ PS C:\Users\Kanat\osarch-kim> Get-Service | Get-Member
 
    TypeName: System.ServiceProcess.ServiceController
 
-Name                      MemberType    Definition                                                                                                         
-----                      ----------    ----------                                                                                                         
-Name                      AliasProperty Name = ServiceName                                                                                                 
-RequiredServices          AliasProperty RequiredServices = ServicesDependedOn                                                                              
-Disposed                  Event         System.EventHandler Disposed(System.Object, System.EventArgs)                                                      
-Close                     Method        void Close()                                                                                                       
-Continue                  Method        void Continue()                                                                                                    
-CreateObjRef              Method        System.Runtime.Remoting.ObjRef CreateObjRef(type requestedType)                                                    
-Dispose                   Method        void Dispose(), void IDisposable.Dispose()                                                                         
-Equals                    Method        bool Equals(System.Object obj)                                                                                     
-ExecuteCommand            Method        void ExecuteCommand(int command)                                                                                   
-GetHashCode               Method        int GetHashCode()                                                                                                  
-GetLifetimeService        Method        System.Object GetLifetimeService()                                                                                 
-GetType                   Method        type GetType()                                                                                                     
-InitializeLifetimeService Method        System.Object InitializeLifetimeService()                                                                          
-Pause                     Method        void Pause()                                                                                                       
-Refresh                   Method        void Refresh()                                                                                                     
-Start                     Method        void Start(), void Start(string[] args)                                                                            
-Stop                      Method        void Stop()                                                                                                        
-WaitForStatus             Method        void WaitForStatus(System.ServiceProcess.ServiceControllerStatus desiredStatus), void WaitForStatus(System.Servi...
-CanPauseAndContinue       Property      bool CanPauseAndContinue {get;}                                                                                    
-CanShutdown               Property      bool CanShutdown {get;}                                                                                            
-CanStop                   Property      bool CanStop {get;}                                                                                                
-Container                 Property      System.ComponentModel.IContainer Container {get;}                                                                  
-DependentServices         Property      System.ServiceProcess.ServiceController[] DependentServices {get;}                                                 
-DisplayName               Property      string DisplayName {get;set;}                                                                                      
-MachineName               Property      string MachineName {get;set;}                                                                                      
-ServiceHandle             Property      System.Runtime.InteropServices.SafeHandle ServiceHandle {get;}                                                     
-ServiceName               Property      string ServiceName {get;set;}                                                                                      
-ServicesDependedOn        Property      System.ServiceProcess.ServiceController[] ServicesDependedOn {get;}                                                
-ServiceType               Property      System.ServiceProcess.ServiceType ServiceType {get;}                                                               
-Site                      Property      System.ComponentModel.ISite Site {get;set;}                                                                        
-StartType                 Property      System.ServiceProcess.ServiceStartMode StartType {get;}                                                            
-Status                    Property      System.ServiceProcess.ServiceControllerStatus Status {get;}                                                        
+Name                      MemberType    Definition                                                                      
+----                      ----------    ----------                                                                      
+Name                      AliasProperty Name = ServiceName                                                              
+RequiredServices          AliasProperty RequiredServices = ServicesDependedOn                                           
+Disposed                  Event         System.EventHandler Disposed(System.Object, System.EventArgs)                   
+Close                     Method        void Close()                                                                    
+Continue                  Method        void Continue()                                                                 
+CreateObjRef              Method        System.Runtime.Remoting.ObjRef CreateObjRef(type requestedType)                 
+Dispose                   Method        void Dispose(), void IDisposable.Dispose()                                      
+Equals                    Method        bool Equals(System.Object obj)                                                  
+ExecuteCommand            Method        void ExecuteCommand(int command)                                                
+GetHashCode               Method        int GetHashCode()                                                               
+GetLifetimeService        Method        System.Object GetLifetimeService()                                              
+GetType                   Method        type GetType()                                                                  
+InitializeLifetimeService Method        System.Object InitializeLifetimeService()                                       
+Pause                     Method        void Pause()                                                                    
+Refresh                   Method        void Refresh()                                                                  
+Start                     Method        void Start(), void Start(string[] args)                                         
+Stop                      Method        void Stop()                                                                     
+WaitForStatus             Method        void WaitForStatus(System.ServiceProcess.ServiceControllerStatus desiredStatu...
+CanPauseAndContinue       Property      bool CanPauseAndContinue {get;}                                                 
+CanShutdown               Property      bool CanShutdown {get;}                                                         
+CanStop                   Property      bool CanStop {get;}                                                             
+Container                 Property      System.ComponentModel.IContainer Container {get;}                               
+DependentServices         Property      System.ServiceProcess.ServiceController[] DependentServices {get;}              
+DisplayName               Property      string DisplayName {get;set;}                                                   
+MachineName               Property      string MachineName {get;set;}                                                   
+ServiceHandle             Property      System.Runtime.InteropServices.SafeHandle ServiceHandle {get;}                  
+ServiceName               Property      string ServiceName {get;set;}                                                   
+ServicesDependedOn        Property      System.ServiceProcess.ServiceController[] ServicesDependedOn {get;}             
+ServiceType               Property      System.ServiceProcess.ServiceType ServiceType {get;}                            
+Site                      Property      System.ComponentModel.ISite Site {get;set;}                                     
+StartType                 Property      System.ServiceProcess.ServiceStartMode StartType {get;}                         
+Status                    Property      System.ServiceProcess.ServiceControllerStatus Status {get;}                     
 ToString                  ScriptMethod  System.Object ToString();
 
-PS C:\Users\Kanat\osarch-kim> Get-Help about_*Operator*
+PS C:\Users\Kanat\osarch-kim> Get-Help about_*Comparison*
 
 PS C:\Users\Kanat\osarch-kim> Get-Help about_Comparison_Operators
 Get-Help не удалось найти about_Comparison_Operators в файле справки в этом сеансе. Чтобы скачать обновленные разделы справки, введите: "Update-Help". Для получения справки в Интернете выполните поиск раздела справки в библиотеке TechNet по адресу https:/go.microsoft.com/fwlink/?LinkID=107116.
 
+PS C:\Users\Kanat\osarch-kim> Get-Command *Tcp*
+
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Function        Get-NetTCPConnection                               1.0.0.0    NetTCPIP                                  
+Function        Get-NetTCPSetting                                  1.0.0.0    NetTCPIP                                  
+Function        Set-NetTCPSetting                                  1.0.0.0    NetTCPIP                                  
+Application     inetcpl.cpl                                        11.0.26... C:\WINDOWS\system32\inetcpl.cpl           
+Application     TCPSVCS.EXE                                        10.0.26... C:\WINDOWS\system32\TCPSVCS.EXE
+
 PS C:\Users\Kanat\osarch-kim> Get-Command *Connection*
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Function        Add-VpnConnection                                  2.0.0.0    VpnClient                                                                    
-Function        Add-VpnConnectionRoute                             2.0.0.0    VpnClient                                                                    
-Function        Add-VpnConnectionTriggerApplication                2.0.0.0    VpnClient                                                                    
-Function        Add-VpnConnectionTriggerDnsConfiguration           2.0.0.0    VpnClient                                                                    
-Function        Add-VpnConnectionTriggerTrustedNetwork             2.0.0.0    VpnClient                                                                    
-Function        Get-DAConnectionStatus                             1.0.0.0    NetworkConnectivityStatus                                                    
-Function        Get-IscsiConnection                                1.0.0.0    iSCSI                                                                        
-Function        Get-NetConnectionProfile                           2.0.0.0    NetConnection                                                                
-Function        Get-NetTCPConnection                               1.0.0.0    NetTCPIP                                                                     
-Function        Get-SmbConnection                                  2.0.0.0    SmbShare                                                                     
-Function        Get-SmbMultichannelConnection                      2.0.0.0    SmbShare                                                                     
-Function        Get-VpnConnection                                  2.0.0.0    VpnClient                                                                    
-Function        Get-VpnConnectionTrigger                           2.0.0.0    VpnClient                                                                    
-Function        Remove-VpnConnection                               2.0.0.0    VpnClient                                                                    
-Function        Remove-VpnConnectionRoute                          2.0.0.0    VpnClient                                                                    
-Function        Remove-VpnConnectionTriggerApplication             2.0.0.0    VpnClient                                                                    
-Function        Remove-VpnConnectionTriggerDnsConfiguration        2.0.0.0    VpnClient                                                                    
-Function        Remove-VpnConnectionTriggerTrustedNetwork          2.0.0.0    VpnClient                                                                    
-Function        Set-NetConnectionProfile                           2.0.0.0    NetConnection                                                                
-Function        Set-VpnConnection                                  2.0.0.0    VpnClient                                                                    
-Function        Set-VpnConnectionIPsecConfiguration                2.0.0.0    VpnClient                                                                    
-Function        Set-VpnConnectionProxy                             2.0.0.0    VpnClient                                                                    
-Function        Set-VpnConnectionTriggerDnsConfiguration           2.0.0.0    VpnClient                                                                    
-Function        Set-VpnConnectionTriggerTrustedNetwork             2.0.0.0    VpnClient                                                                    
-Function        Test-NetConnection                                 1.0.0.0    NetTCPIP                                                                     
-Function        Update-SmbMultichannelConnection                   2.0.0.0    SmbShare                                                                     
-Cmdlet          Add-AppvClientConnectionGroup                      1.0.0.0    AppvClient                                                                   
-Cmdlet          Disable-AppvClientConnectionGroup                  1.0.0.0    AppvClient                                                                   
-Cmdlet          Enable-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                                                   
-Cmdlet          Get-AppvClientConnectionGroup                      1.0.0.0    AppvClient                                                                   
-Cmdlet          Mount-AppvClientConnectionGroup                    1.0.0.0    AppvClient                                                                   
-Cmdlet          Remove-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                                                   
-Cmdlet          Repair-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                                                   
-Cmdlet          Stop-AppvClientConnectionGroup                     1.0.0.0    AppvClient                                                                   
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Function        Add-VpnConnection                                  2.0.0.0    VpnClient                                 
+Function        Add-VpnConnectionRoute                             2.0.0.0    VpnClient                                 
+Function        Add-VpnConnectionTriggerApplication                2.0.0.0    VpnClient                                 
+Function        Add-VpnConnectionTriggerDnsConfiguration           2.0.0.0    VpnClient                                 
+Function        Add-VpnConnectionTriggerTrustedNetwork             2.0.0.0    VpnClient                                 
+Function        Get-DAConnectionStatus                             1.0.0.0    NetworkConnectivityStatus                 
+Function        Get-IscsiConnection                                1.0.0.0    iSCSI                                     
+Function        Get-NetConnectionProfile                           2.0.0.0    NetConnection                             
+Function        Get-NetTCPConnection                               1.0.0.0    NetTCPIP                                  
+Function        Get-SmbConnection                                  2.0.0.0    SmbShare                                  
+Function        Get-SmbMultichannelConnection                      2.0.0.0    SmbShare                                  
+Function        Get-VpnConnection                                  2.0.0.0    VpnClient                                 
+Function        Get-VpnConnectionTrigger                           2.0.0.0    VpnClient                                 
+Function        Remove-VpnConnection                               2.0.0.0    VpnClient                                 
+Function        Remove-VpnConnectionRoute                          2.0.0.0    VpnClient                                 
+Function        Remove-VpnConnectionTriggerApplication             2.0.0.0    VpnClient                                 
+Function        Remove-VpnConnectionTriggerDnsConfiguration        2.0.0.0    VpnClient                                 
+Function        Remove-VpnConnectionTriggerTrustedNetwork          2.0.0.0    VpnClient                                 
+Function        Set-NetConnectionProfile                           2.0.0.0    NetConnection                             
+Function        Set-VpnConnection                                  2.0.0.0    VpnClient                                 
+Function        Set-VpnConnectionIPsecConfiguration                2.0.0.0    VpnClient                                 
+Function        Set-VpnConnectionProxy                             2.0.0.0    VpnClient                                 
+Function        Set-VpnConnectionTriggerDnsConfiguration           2.0.0.0    VpnClient                                 
+Function        Set-VpnConnectionTriggerTrustedNetwork             2.0.0.0    VpnClient                                 
+Function        Test-NetConnection                                 1.0.0.0    NetTCPIP                                  
+Function        Update-SmbMultichannelConnection                   2.0.0.0    SmbShare                                  
+Cmdlet          Add-AppvClientConnectionGroup                      1.0.0.0    AppvClient                                
+Cmdlet          Disable-AppvClientConnectionGroup                  1.0.0.0    AppvClient                                
+Cmdlet          Enable-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                
+Cmdlet          Get-AppvClientConnectionGroup                      1.0.0.0    AppvClient                                
+Cmdlet          Mount-AppvClientConnectionGroup                    1.0.0.0    AppvClient                                
+Cmdlet          Remove-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                
+Cmdlet          Repair-AppvClientConnectionGroup                   1.0.0.0    AppvClient                                
+Cmdlet          Stop-AppvClientConnectionGroup                     1.0.0.0    AppvClient                                
 Cmdlet          Test-Connection                                    3.1.0.0    Microsoft.PowerShell.Management
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Test-Connection -Parameter *Port*
@@ -457,13 +580,18 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Test-Connection -Examples
     
 
 ЗАМЕЧАНИЯ
-    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только часть справки.
-        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой Update-Help.
-        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Test-Connection -Online" или 
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Test-Connection 
+    -Online" или 
            перейдите к https://go.microsoft.com/fwlink/?LinkID=135266.
 
 PS C:\Users\Kanat\osarch-kim> Test-Connection -TargetName example.com -TcpPort 443
 Не удается найти параметр, соответствующий имени параметра "TargetName".
+
+PS C:\Users\Kanat\osarch-kim> Get-Help about_*WhatIf*
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Stop-Service -Parameter WhatIf
 
@@ -483,26 +611,50 @@ Get-Help не удалось найти about_CommonParameters в файле с�
 
 PS C:\Users\Kanat\osarch-kim> Get-Command *Csv*
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Alias           epcsv -> Export-Csv                                                                                                                        
-Alias           ipcsv -> Import-Csv                                                                                                                        
-Function        Clear-PcsvDeviceLog                                1.0.0.0    PcsvDevice                                                                   
-Function        Get-PcsvDevice                                     1.0.0.0    PcsvDevice                                                                   
-Function        Get-PcsvDeviceLog                                  1.0.0.0    PcsvDevice                                                                   
-Function        Restart-PcsvDevice                                 1.0.0.0    PcsvDevice                                                                   
-Function        Set-PcsvDeviceBootConfiguration                    1.0.0.0    PcsvDevice                                                                   
-Function        Set-PcsvDeviceNetworkConfiguration                 1.0.0.0    PcsvDevice                                                                   
-Function        Set-PcsvDeviceUserPassword                         1.0.0.0    PcsvDevice                                                                   
-Function        Start-PcsvDevice                                   1.0.0.0    PcsvDevice                                                                   
-Function        Stop-PcsvDevice                                    1.0.0.0    PcsvDevice                                                                   
-Cmdlet          ConvertFrom-Csv                                    3.1.0.0    Microsoft.PowerShell.Utility                                                 
-Cmdlet          ConvertTo-Csv                                      3.1.0.0    Microsoft.PowerShell.Utility                                                 
-Cmdlet          Export-Csv                                         3.1.0.0    Microsoft.PowerShell.Utility                                                 
-Cmdlet          Import-Csv                                         3.1.0.0    Microsoft.PowerShell.Utility                                                 
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Alias           epcsv -> Export-Csv                                                                                     
+Alias           ipcsv -> Import-Csv                                                                                     
+Function        Clear-PcsvDeviceLog                                1.0.0.0    PcsvDevice                                
+Function        Get-PcsvDevice                                     1.0.0.0    PcsvDevice                                
+Function        Get-PcsvDeviceLog                                  1.0.0.0    PcsvDevice                                
+Function        Restart-PcsvDevice                                 1.0.0.0    PcsvDevice                                
+Function        Set-PcsvDeviceBootConfiguration                    1.0.0.0    PcsvDevice                                
+Function        Set-PcsvDeviceNetworkConfiguration                 1.0.0.0    PcsvDevice                                
+Function        Set-PcsvDeviceUserPassword                         1.0.0.0    PcsvDevice                                
+Function        Start-PcsvDevice                                   1.0.0.0    PcsvDevice                                
+Function        Stop-PcsvDevice                                    1.0.0.0    PcsvDevice                                
+Cmdlet          ConvertFrom-Csv                                    3.1.0.0    Microsoft.PowerShell.Utility              
+Cmdlet          ConvertTo-Csv                                      3.1.0.0    Microsoft.PowerShell.Utility              
+Cmdlet          Export-Csv                                         3.1.0.0    Microsoft.PowerShell.Utility              
+Cmdlet          Import-Csv                                         3.1.0.0    Microsoft.PowerShell.Utility              
 Application     ucsvc.exe                                          10.0.26... C:\WINDOWS\system32\ucsvc.exe
 
-PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv -Full
+PS C:\Users\Kanat\osarch-kim> Get-Help ConvertTo-Csv
+
+ИМЯ
+    ConvertTo-Csv
+    
+СИНТАКСИС
+    ConvertTo-Csv [-InputObject] <psobject> [[-Delimiter] <char>]  [<CommonParameters>]
+    
+    ConvertTo-Csv [-InputObject] <psobject>  [<CommonParameters>]
+    
+
+ПСЕВДОНИМЫ
+    Отсутствует
+    
+
+ЗАМЕЧАНИЯ
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help ConvertTo-Csv -Online" 
+    или 
+           перейдите к https://go.microsoft.com/fwlink/?LinkID=135203.
+
+PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv
 
 ИМЯ
     Export-Csv
@@ -512,48 +664,139 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv -Full
     
     Export-Csv [[-Path] <string>]  [<CommonParameters>]
     
+
+ПСЕВДОНИМЫ
+    epcsv
     
-ПАРАМЕТРЫ
-    -Append
-        
-        Требуется?                   false
-        Позиция?                     Имя задано
-        Принимать входные данные конвейера?false
-        Имя набора параметров           (Все)
-        Псевдонимы                      Отсутствует
-        Динамический?                     false
-        
-    -Confirm
-        
-        Требуется?                   false
-        Позиция?                     Имя задано
-        Принимать входные данные конвейера?false
-        Имя набора параметров           (Все)
-        Псевдонимы                      cf
-        Динамический?                     false
-        
-    -Delimiter <char>
-        
-        Требуется?                   false
-        Позиция?                     1
-        Принимать входные данные конвейера?false
-        Имя набора параметров           Delimiter
-        Псевдонимы                      Отсутствует
-        Динамический?                     false
-        
-    -Encoding <string>
-        
-        Требуется?                   false
-        Позиция?                     Имя задано
-        Принимать входные данные конвейера?false
-        Имя набора параметров           (Все)
-        Псевдонимы                      Отсутствует
-        Динамический?                     false
-        
-    -Force
-        
-        Требуется?                   false
--- More --
+
+ЗАМЕЧАНИЯ
+    Команде Get-Help не удалось найти файлы справки для этого командлета на этом компьютере. Она отображает только 
+    часть справки.
+        — Чтобы скачать и установить файлы справки для модуля, включающего этот командлет, воспользуйтесь командой 
+    Update-Help.
+        — Чтобы просмотреть раздел справки для этого командлета в Интернете, введите: "Get-Help Export-Csv -Online" или 
+           перейдите к https://go.microsoft.com/fwlink/?LinkID=113299.
+
+PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv -Parameter *
+
+-Append
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-Confirm
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      cf
+    Динамический?                     false
+    
+
+-Delimiter <char>
+    
+    Требуется?                   false
+    Позиция?                     1
+    Принимать входные данные конвейера?false
+    Имя набора параметров           Delimiter
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-Encoding <string>
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-Force
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-InputObject <psobject>
+    
+    Требуется?                   true
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?true (ByValue, ByPropertyName)
+    Имя набора параметров           (Все)
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-LiteralPath <string>
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      PSPath
+    Динамический?                     false
+    
+
+-NoClobber
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      NoOverwrite
+    Динамический?                     false
+    
+
+-NoTypeInformation
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      NTI
+    Динамический?                     false
+    
+
+-Path <string>
+    
+    Требуется?                   false
+    Позиция?                     0
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-UseCulture
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           UseCulture
+    Псевдонимы                      Отсутствует
+    Динамический?                     false
+    
+
+-WhatIf
+    
+    Требуется?                   false
+    Позиция?                     Имя задано
+    Принимать входные данные конвейера?false
+    Имя набора параметров           (Все)
+    Псевдонимы                      wi
+    Динамический?                     false
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv -Parameter NoClobber
 
@@ -568,23 +811,13 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Export-Csv -Parameter NoClobber
 
 PS C:\Users\Kanat\osarch-kim> Get-Command *ExecutionPolicy*
 
-CommandType     Name                                               Version    Source                                                                       
------------     ----                                               -------    ------                                                                       
-Cmdlet          Get-ExecutionPolicy                                3.0.0.0    Microsoft.PowerShell.Security                                                
+CommandType     Name                                               Version    Source                                    
+-----------     ----                                               -------    ------                                    
+Cmdlet          Get-ExecutionPolicy                                3.0.0.0    Microsoft.PowerShell.Security             
 Cmdlet          Set-ExecutionPolicy                                3.0.0.0    Microsoft.PowerShell.Security
 
 PS C:\Users\Kanat\osarch-kim> Get-ExecutionPolicy
 RemoteSigned
-
-PS C:\Users\Kanat\osarch-kim> Get-ExecutionPolicy -List
-
-        Scope ExecutionPolicy
-        ----- ---------------
-MachinePolicy       Undefined
-   UserPolicy       Undefined
-      Process       Undefined
-  CurrentUser    RemoteSigned
- LocalMachine       Undefined
 
 PS C:\Users\Kanat\osarch-kim> Get-Help Set-ExecutionPolicy -Parameter Scope
 
@@ -597,8 +830,9 @@ PS C:\Users\Kanat\osarch-kim> Get-Help Set-ExecutionPolicy -Parameter Scope
     Псевдонимы                      Отсутствует
     Динамический?                     false
 
+PS C:\Users\Kanat\osarch-kim> Stop-Transcript
 **********************
 PowerShell transcript end
-End time: 20261227212455
+End time: 20261227212807
 **********************
 
